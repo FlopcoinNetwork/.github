@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Flopcoin mark">
+  <title>Flopcoin</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EE6D6"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="244" fill="url(#rim)"/>
+  <circle cx="256" cy="256" r="228" fill="#0B1020"/>
+  <path d="M262 408 C256 344 268 276 292 206" fill="none" stroke="#2EE6D6" stroke-width="16" stroke-linecap="round"/>
+  <g fill="#2EE6D6">
+    <path d="M292 206 C250 158 186 156 138 196 C192 180 240 188 292 206 Z"/>
+    <path d="M292 206 C266 138 212 104 152 110 C212 130 254 160 292 206 Z"/>
+    <path d="M292 206 C298 138 342 96 402 92 C352 122 322 158 292 206 Z"/>
+    <path d="M292 206 C330 158 394 158 442 200 C388 180 340 186 292 206 Z"/>
+    <path d="M292 206 C324 188 382 208 408 262 C366 230 328 218 292 206 Z"/>
+    <path d="M292 206 C256 190 198 208 174 262 C216 230 254 218 292 206 Z"/>
+  </g>
+</svg>

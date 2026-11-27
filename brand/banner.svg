@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Flopcoin Network">
+  <title>Flopcoin Network</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.6" stop-color="#1B1240"/>
+      <stop offset="1" stop-color="#3A1456"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB547"/>
+      <stop offset="0.55" stop-color="#FF5E7E"/>
+      <stop offset="1" stop-color="#C13DFF"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2EE6D6"/>
+      <stop offset="1" stop-color="#8A5CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2EE6D6" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="coinFace"><circle cx="256" cy="256" r="218"/></clipPath>
+    <clipPath id="heroDisc"><circle cx="1090" cy="160" r="128"/></clipPath>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+
+  <!-- right: sunset hero inside a round window -->
+  <g clip-path="url(#heroDisc)">
+    <rect x="950" y="20" width="280" height="280" fill="#1B1240"/>
+    <circle cx="1090" cy="170" r="96" fill="url(#sun)"/>
+    <g fill="#1B1240">
+      <rect x="990" y="176" width="200" height="5"/>
+      <rect x="990" y="194" width="200" height="8"/>
+      <rect x="990" y="214" width="200" height="11"/>
+    </g>
+    <path d="M950 300 L950 246 Q1090 214 1230 246 L1230 300 Z" fill="#0B1020"/>
+    <path d="M950 246 Q1090 214 1230 246" fill="none" stroke="#2EE6D6" stroke-width="2.5"/>
+    <path d="M1094 232 C1090 204 1096 172 1110 142" fill="none" stroke="#0B1020" stroke-width="9" stroke-linecap="round"/>
+    <g fill="#0B1020" stroke="#2EE6D6" stroke-width="2" stroke-linejoin="round">
+      <path d="M1110 142 C1086 112 1044 110 1014 132 C1048 124 1080 128 1110 142 Z"/>
+      <path d="M1110 142 C1094 98 1060 76 1022 80 C1060 94 1088 114 1110 142 Z"/>
+      <path d="M1110 142 C1114 98 1142 70 1180 68 C1148 88 1130 112 1110 142 Z"/>
+      <path d="M1110 142 C1134 112 1176 112 1206 136 C1172 126 1140 130 1110 142 Z"/>
+      <path d="M1110 142 C1132 130 1170 144 1186 178 C1160 160 1134 152 1110 142 Z"/>
+      <path d="M1110 142 C1088 130 1050 144 1034 178 C1060 160 1086 152 1110 142 Z"/>
+    </g>
+  </g>
+  <circle cx="1090" cy="160" r="128" fill="none" stroke="url(#rim)" stroke-width="4"/>
+
+  <!-- left: coin mark (same geometry as the master logo) -->
+  <g transform="translate(48 48) scale(0.43)">
+    <circle cx="256" cy="256" r="244" fill="url(#rim)"/>
+    <circle cx="256" cy="256" r="228" fill="#0B1020"/>
+    <circle cx="256" cy="256" r="218" fill="#1B1240"/>
+    <g clip-path="url(#coinFace)">
+      <circle cx="256" cy="292" r="128" fill="url(#sun)"/>
+      <g fill="#1B1240">
+        <rect x="128" y="318" width="256" height="6"/>
+        <rect x="128" y="340" width="256" height="9"/>
+        <rect x="128" y="364" width="256" height="12"/>
+      </g>
+      <rect x="0" y="392" width="512" height="120" fill="#0B1020"/>
+      <path d="M150 392 Q256 352 362 392 Z" fill="#0B1020"/>
+      <path d="M150 392 Q256 352 362 392" fill="none" stroke="#2EE6D6" stroke-width="3"/>
+      <path d="M262 372 C258 322 266 270 286 214" fill="none" stroke="#0B1020" stroke-width="13" stroke-linecap="round"/>
+      <g fill="#0B1020" stroke="#2EE6D6" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M286 214 C250 170 190 168 146 202 C196 190 238 198 286 214 Z"/>
+        <path d="M286 214 C262 150 214 118 160 124 C214 142 250 170 286 214 Z"/>
+        <path d="M286 214 C292 150 330 110 384 106 C340 134 314 168 286 214 Z"/>
+        <path d="M286 214 C322 168 382 168 426 206 C378 190 334 196 286 214 Z"/>
+        <path d="M286 214 C318 196 372 214 396 262 C358 234 322 226 286 214 Z"/>
+        <path d="M286 214 C252 198 200 214 176 262 C214 234 250 226 286 214 Z"/>
+      </g>
+    </g>
+  </g>
+
+  <text x="276" y="128" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="64" font-weight="700" fill="#E8ECF8" letter-spacing="1">FLOPCOIN</text>
+  <text x="278" y="172" font-family="'JetBrains Mono', Consolas, monospace" font-size="22" fill="#2EE6D6">Fail forward. Verified.</text>
+  <text x="278" y="216" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" fill="#8B93B5">Scrypt + AuxPoW · community-run since 2026 · flopcoin.net</text>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="14" fill="#E8ECF8">
+    <rect x="278" y="240" width="132" height="30" rx="6" fill="#0B1020" stroke="#2EE6D6" stroke-opacity="0.6"/>
+    <text x="294" y="260">Core v2.0.1.0</text>
+    <rect x="422" y="240" width="112" height="30" rx="6" fill="#0B1020" stroke="#8A5CFF" stroke-opacity="0.8"/>
+    <text x="438" y="260">P2P 32552</text>
+  </g>
+</svg>
