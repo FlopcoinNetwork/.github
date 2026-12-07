@@ -66,7 +66,7 @@ reserved for hero areas, banners and social art. Contrast of `--text` on `--ink`
 - Sections: Download (with hashes) · Network (live) · Developers (RPC, Docker, API) · Roadmap · Security.
 - Performance budget: first paint under 2 s on mobile, 3D lazy-loaded, static fallback image, `prefers-reduced-motion` respected.
 
-### Social (Discord, X, Telegram, YouTube, BitcoinTalk)
+### Social (X, GitHub)
 - Avatar: mark on `--ink`. Banner: `social-card.svg` with the sunset layer.
 - Post template: **what shipped** (1 line) · **proof** (hash / link / screenshot) · **what is next**.
 - No price talk, no promises of integrations that are not live.
